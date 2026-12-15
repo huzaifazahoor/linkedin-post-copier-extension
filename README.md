@@ -28,6 +28,7 @@ Copying posts straight from LinkedIn gives you links, "… more" buttons, names,
 | 🔢 Post count | Copy only the latest N posts, or leave it empty for all |
 | 🔁 Skip reposts | Leave out posts you only reposted |
 | 🌗 Dark mode | Follows your system theme |
+| 📌 Copy one post | A **Copy** button on every post in your feed copies it as markdown |
 
 ---
 
@@ -48,6 +49,32 @@ Copying posts straight from LinkedIn gives you links, "… more" buttons, names,
 3. Click the extension icon.
 4. Optionally enter how many posts to copy and choose whether to skip reposts.
 5. Click **Copy posts**, then paste anywhere, like ChatGPT or Claude.
+
+---
+
+## 📌 Copy one post
+
+Every post in your feed gets a **Copy** button next to Send. Click it to copy that post as markdown, with the name, username, post age and tagline:
+
+```
+**Jeff Burke** (/in/burke-jeff) · 2h · VP, Replit
+
+Post text...
+```
+
+Reposts copy both parts. The reposter's name, tagline and thoughts come first, then the original post as a quote:
+
+```
+**Huzaifa Zahoor** (/in/huzaifazahoor) · 3w · stock market software developer
+
+My thoughts on it...
+
+> **Shehzad Raheem** (/in/shehzadraheemflutterdeveloper) · 3w · Team Lead @ VGA
+>
+> Original post text...
+```
+
+Plain reposts with no thoughts show only the reposter's name, since LinkedIn doesn't show their tagline there.
 
 ---
 

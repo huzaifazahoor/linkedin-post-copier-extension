@@ -1,0 +1,33 @@
+/* !important so LinkedIn's own styles can't hide or squash the button */
+.lcp-btn {
+  all: unset;
+  display: inline-flex !important;
+  align-items: center !important;
+  align-self: center !important;
+  flex: 0 0 auto !important;
+  min-width: max-content !important;
+  height: 32px !important;
+  margin: 0 4px !important;
+  padding: 0 12px !important;
+  box-sizing: border-box !important;
+  border: 1px solid #0a66c2 !important;
+  border-radius: 16px !important;
+  background: transparent !important;
+  color: #0a66c2 !important;
+  font: 600 14px/1 -apple-system, "Segoe UI", system-ui, sans-serif !important;
+  white-space: nowrap !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  cursor: pointer !important;
+  position: relative !important;
+  z-index: 1 !important;
+}
+.lcp-btn:hover { background: rgba(10, 102, 194, 0.1) !important; }
+.lcp-btn.lcp-ok { border-color: #057642 !important; color: #057642 !important; }
+.lcp-btn.lcp-err { border-color: #cc1016 !important; color: #cc1016 !important; }
+
+@media (prefers-color-scheme: dark) {
+  .lcp-btn { border-color: #71b7fb !important; color: #71b7fb !important; }
+  .lcp-btn.lcp-ok { border-color: #6fd3a0 !important; color: #6fd3a0 !important; }
+  .lcp-btn.lcp-err { border-color: #f2a29c !important; color: #f2a29c !important; }
+}
